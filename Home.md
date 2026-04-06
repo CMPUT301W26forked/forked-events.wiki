@@ -1,6 +1,7 @@
 Welcome to the forked-events wiki!
 
-![301 Project drawio](https://github.com/user-attachments/assets/39b82afd-663c-4cf0-9567-8b298143a8a8)
+![301 Project drawio (1)](https://github.com/user-attachments/assets/1241b75c-5748-4f05-a56c-e11d9f66697b)
+
 
 
 
